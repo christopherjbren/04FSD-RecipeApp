@@ -244,15 +244,21 @@ and individual recipe detail pages.
 ```
 
 ```text
-Create case-insensitive React search logic that filters recipes by name, category, cuisine, description, or ingredients. Return every recipe when the search input is empty. 
+Create case-insensitive React search logic that filters recipes by name, 
+category, cuisine, description, or ingredients. Return every recipe when 
+the search input is empty. 
 ```
 
 ```text
-Create a React Router recipe detail page that gets the recipe id from useParams, converts the id to a number, finds the matching recipe, and displays its ingredients and numbered instructions. 
+Create a React Router recipe detail page that gets the recipe id from 
+useParams, converts the id to a number, finds the matching recipe, and 
+displays its ingredients and numbered instructions. 
 ```
 
 ```text
-Create responsive CSS for a modern recipe app. Use a three-column card grid on desktop, two columns on tablets, and one column on phones. Include hover states and accessible focus styles. 
+Create responsive CSS for a modern recipe app. Use a three-column card grid 
+on desktop, two columns on tablets, and one column on phones. Include hover 
+states and accessible focus styles. 
 ```
 
 ## Adding Another Recipe
