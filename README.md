@@ -235,12 +235,24 @@ GitHub Copilot was used as an AI-assisted development tool for tasks such as:
 
 All generated code should be reviewed, tested, and adjusted by the developer before submission. Screenshots of representative prompts and responses may be included as evidence of Copilot usage.
 
-## Suggested Copilot Prompt
+## Integrated CoPilot Prompts (with corresponding code changes and validation)
 
 ```text
-Create a reusable React RecipeCard component that accepts a recipe prop and
-displays the image, name, description, category, total cooking time, servings,
-and a React Router link to the recipe detail page.
+Create a component plan for a beginner-friendly React recipe app. The app
+should contain recipe cards, mock data, search functionality, React Router,
+and individual recipe detail pages.
+```
+
+```text
+Create case-insensitive React search logic that filters recipes by name, category, cuisine, description, or ingredients. Return every recipe when the search input is empty. 
+```
+
+```text
+Create a React Router recipe detail page that gets the recipe id from useParams, converts the id to a number, finds the matching recipe, and displays its ingredients and numbered instructions. 
+```
+
+```text
+Create responsive CSS for a modern recipe app. Use a three-column card grid on desktop, two columns on tablets, and one column on phones. Include hover states and accessible focus styles. 
 ```
 
 ## Adding Another Recipe
